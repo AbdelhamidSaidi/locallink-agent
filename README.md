@@ -1,6 +1,9 @@
-# LocalLink Agent
+# LocalLink Agent 🏆
 
-**Winner of the Deloitte Hackathon Stagiaires FY27 (Casablanca, 4 December 2026), built solo.**
+![Deloitte Hackathon Stagiaires FY27 – Winner](https://img.shields.io/badge/Deloitte%20Hackathon%20Stagiaires%20FY27-Winner-86BC25?style=for-the-badge)
+
+> **🏆 Winning project of the Deloitte Hackathon Stagiaires FY27**, Casablanca, 4 December 2026.
+> Built solo by Abdelhamid Saidi. The win came with a selection for an internship in Deloitte's Customer team.
 
 LocalLink Agent turns one sentence from a buyer into a ranked, explained list of local suppliers in Morocco (cooperatives, small and medium businesses), and sends nothing without the buyer's approval. Suppliers take part from a Telegram bot, so they never need Salesforce.
 
